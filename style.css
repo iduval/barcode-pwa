@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 10px;
+  background: #f9f9f9;
+}
+
+#scanner-container {
+  width: 100%;
+  max-width: 400px;
+  margin: 10px auto;
+}
+
+video {
+  width: 100%;
+  border: 2px solid #0d6efd;
+  border-radius: 10px;
+}
+button {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #084298;
+}

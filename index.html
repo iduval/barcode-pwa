@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scanner Code-Barres</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0d6efd"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Scanner Code-Barres</h1>
+  <button id="start-scan">📷 Démarrer le scan</button>
+  <div id="scanner-container"></div>
+
+  <h2>Codes scannés</h2>
+  <ul id="codes-list"></ul>
+
+  <button id="download-csv">💾 Télécharger CSV</button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/quagga/0.12.1/quagga.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
